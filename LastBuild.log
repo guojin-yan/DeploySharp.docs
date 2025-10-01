@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="utf-8"?>
-<shfbBuild product="Sandcastle Help File Builder and Tools" version="2025.3.22.0" projectFile="E:\GitSpace\DeploySharp\docs\shfb\API_Help_File_cn.shfbproj" started="2025/10/2 0:51:51">
+<shfbBuild product="Sandcastle Help File Builder and Tools" version="2025.3.22.0" projectFile="E:\GitSpace\DeploySharp\docs\shfb\API_Help_File_cn.shfbproj" started="2025/10/2 1:23:32">
 <buildStep step="Initializing">
 The Sandcastle tools are located in &#39;C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder&#39;
 Locating components in the following folder(s):
@@ -218,14 +218,14 @@ Generating shared content files (zh-CN, 中文(简体，中国))...
 </buildStep>
 <buildStep step="GenerateApiFilter">
 Generating API filter for MRefBuilder...
-    Last step completed in 00:00:00.0300
+    Last step completed in 00:00:00.0280
 </buildStep>
 <buildStep step="GenerateReflectionInfo">
 Generating reflection information...
-[C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\MSBuild.exe - GenerateRefInfo-fed83f4f-9bd0-426e-a727-f27fa1b3a3ef.proj]
-鐢熸垚鍚姩鏃堕棿涓?2025/10/2 0:51:52銆?
+[C:\Program Files\Microsoft Visual Studio\2022\Community\MSBuild\Current\Bin\amd64\MSBuild.exe - GenerateRefInfo-680caf38-2e65-442b-80fb-2600799d3dcb.proj]
+鐢熸垚鍚姩鏃堕棿涓?2025/10/2 1:23:33銆?
 
-鑺傜偣 1 涓婄殑椤圭洰鈥淓:\GitSpace\DeploySharp\docs\shfb\Help_cn\Working\GenerateRefInfo-fed83f4f-9bd0-426e-a727-f27fa1b3a3ef.proj鈥?榛樿鐩爣)銆?
+鑺傜偣 1 涓婄殑椤圭洰鈥淓:\GitSpace\DeploySharp\docs\shfb\Help_cn\Working\GenerateRefInfo-680caf38-2e65-442b-80fb-2600799d3dcb.proj鈥?榛樿鐩爣)銆?
 PrepareForBuild:
   姝ｅ湪鍒涘缓鐩綍鈥渙bj\Debug\鈥濄€?
 GenerateRefInfo:
@@ -235,32 +235,32 @@ GenerateRefInfo:
   Loaded 3 assemblies for reflection and 179 dependency assemblies.
   Using framework redirect &#39;System.Runtime.InteropServices, Version=9.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39; in place of &#39;System.Runtime.InteropServices, Version=4.2.2.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a&#39;
   Using framework redirect &#39;System.Text.Json, Version=9.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51&#39; in place of &#39;System.Text.Json, Version=9.0.0.0, Culture=neutral, PublicKeyToken=cc7b13ffcd2ddd51&#39;
-  Wrote information on 1 namespaces, 2 types, and 20 members
+  Wrote information on 6 namespaces, 157 types, and 895 members
   Merging duplicate type and member information
-  Merged 2 duplicate type(s) and 6 duplicate member(s)
-宸插畬鎴愮敓鎴愰」鐩€淓:\GitSpace\DeploySharp\docs\shfb\Help_cn\Working\GenerateRefInfo-fed83f4f-9bd0-426e-a727-f27fa1b3a3ef.proj鈥?榛樿鐩爣)鐨勬搷浣溿€?
-    Last step completed in 00:00:00.7635
+  Merged 48 duplicate type(s) and 63 duplicate member(s)
+宸插畬鎴愮敓鎴愰」鐩€淓:\GitSpace\DeploySharp\docs\shfb\Help_cn\Working\GenerateRefInfo-680caf38-2e65-442b-80fb-2600799d3dcb.proj鈥?榛樿鐩爣)鐨勬搷浣溿€?
+    Last step completed in 00:00:00.7345
 </buildStep>
 <buildStep step="ApplyDocumentModel">
 Applying document model to reflection output...
-    Last step completed in 00:00:00.0149
+    Last step completed in 00:00:00.1350
 </buildStep>
 <buildStep step="AddNamespaceGroups">
 Adding namespace group entries...
 Added 0 namespace group entries
-    Last step completed in 00:00:00.0151
+    Last step completed in 00:00:00.1480
 </buildStep>
 <buildStep step="AddApiTopicFilenames">
 Adding topic filenames to API members...
-    Last step completed in 00:00:00.0170
+    Last step completed in 00:00:00.1520
 </buildStep>
 <buildStep step="GenerateApiTopicManifest">
 Generating API topic manifest...
-    Last step completed in 00:00:00.0140
+    Last step completed in 00:00:00.1370
 </buildStep>
 <buildStep step="GenerateNamespaceSummaries">
 Generating namespace summary information...
-    Last step completed in 00:00:01.9042
+    Last step completed in 00:00:01.8995
 </buildStep>
 <buildStep step="GenerateInheritedDocumentation">
 Generating inherited documentation...
@@ -388,7 +388,7 @@ Indexed 154453 members in 401 file(s).  116 file(s) to scan for &lt;inheritdoc /
 Merging inherited documentation...
 
 Documentation merged successfully.  Merged comments were saved in &#39;E:\GitSpace\DeploySharp\docs\shfb\Help_cn\Working\_InheritedDocs_.xml&#39;.
-    Last step completed in 00:00:01.4002
+    Last step completed in 00:00:01.6216
 </buildStep>
 <buildStep step="CopyAdditionalContent">
 Copying additional content files...
@@ -402,11 +402,11 @@ Merging conceptual and additional tables of contents...
 <buildStep step="GenerateIntermediateTableOfContents">
 Generating intermediate table of contents file for API content...
 Generating conceptual content intermediate TOC file...
-    Last step completed in 00:00:00.0020
+    Last step completed in 00:00:00.0390
 </buildStep>
 <buildStep step="CreateBuildAssemblerConfigs">
 Creating Sandcastle configuration files...
-    Last step completed in 00:00:00.3646
+    Last step completed in 00:00:00.3636
 </buildStep>
 <buildStep step="CombiningIntermediateTocFiles">
 Combining conceptual and API intermediate TOC files...
@@ -417,7 +417,7 @@ Merging custom build component configurations
 E:\GitSpace\DeploySharp\docs\shfb\Help_cn\Working\BuildAssembler.config
   Updating reference topic configurations.
   No conceptual content.  Removing conceptual content components.
-    Last step completed in 00:00:00.0160
+    Last step completed in 00:00:00.0140
 </buildStep>
 <buildStep step="BuildTopics">
 Building help topics...
@@ -425,28 +425,10 @@ Building help topics...
 Loading TOC info and adding unique IDs to parent nodes
 </plugIn>Loading configuration...
 Processing topics...
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [N:DeploySharp] Unknown reference link target &#39;N:DeploySharp.Common&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [N:DeploySharp] Unknown reference link target &#39;N:DeploySharp.Common&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [N:DeploySharp] Unknown reference link target &#39;N:DeploySharp.Data&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [N:DeploySharp] Unknown reference link target &#39;N:DeploySharp.Data&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [N:DeploySharp] Unknown reference link target &#39;N:DeploySharp.Engine&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [N:DeploySharp] Unknown reference link target &#39;N:DeploySharp.Engine&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [N:DeploySharp] Unknown reference link target &#39;N:DeploySharp.Log&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [N:DeploySharp] Unknown reference link target &#39;N:DeploySharp.Log&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [N:DeploySharp] Unknown reference link target &#39;N:DeploySharp.Model&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [N:DeploySharp] Unknown reference link target &#39;N:DeploySharp.Model&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.#ctor(DeploySharp.Model.ModelType,DeploySharp.Model.IConfig)] Unknown reference link target &#39;T:DeploySharp.Model.ModelType&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.#ctor(DeploySharp.Model.ModelType,DeploySharp.Model.IConfig)] Unknown reference link target &#39;T:DeploySharp.Model.IConfig&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.#ctor(DeploySharp.Model.ModelType,System.String,DeploySharp.Engine.InferenceBackend,DeploySharp.Engine.DeviceType)] Unknown reference link target &#39;T:DeploySharp.Model.ModelType&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.#ctor(DeploySharp.Model.ModelType,System.String,DeploySharp.Engine.InferenceBackend,DeploySharp.Engine.DeviceType)] Unknown reference link target &#39;T:DeploySharp.Engine.InferenceBackend&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.#ctor(DeploySharp.Model.ModelType,System.String,DeploySharp.Engine.InferenceBackend,DeploySharp.Engine.DeviceType)] Unknown reference link target &#39;T:DeploySharp.Engine.DeviceType&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.#ctor(DeploySharp.Model.ModelType,System.String,DeploySharp.Engine.InferenceBackend,DeploySharp.Engine.DeviceType)] Unknown reference link target &#39;T:DeploySharp.Common.DeploySharpException&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.Finalize] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Pipeline.model] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:DeploySharp.Pipeline.model] Unknown reference link target &#39;T:DeploySharp.Model.IModel&#39;.
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.Predict(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.Predict(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.Predict(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:DeploySharp.Data.Result&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAndDrawing(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAndDrawing(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Missing &lt;param name=&quot;img&quot;/&gt; documentation
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.PredictAndDrawing(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
@@ -457,7 +439,6 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAsync
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAsync(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Missing &lt;param name=&quot;img&quot;/&gt; documentation
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.PredictAsync(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.PredictAsync(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.PredictAsync(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:DeploySharp.Data.Result&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAsyncAndDrawing(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAsyncAndDrawing(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Missing &lt;param name=&quot;img&quot;/&gt; documentation
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.PredictAsyncAndDrawing(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
@@ -465,12 +446,10 @@ SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.Pr
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.PredictAsyncAndDrawing(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.PredictAsyncAndDrawing(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Pipeline.visualizeHandler] Missing &lt;summary&gt; documentation
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:DeploySharp.Pipeline.visualizeHandler] Unknown reference link target &#39;T:DeploySharp.Data.Visualize.VisualizeHandler&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.Predict(OpenCvSharp.Mat)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.Predict(OpenCvSharp.Mat)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.Predict(OpenCvSharp.Mat)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.Predict(OpenCvSharp.Mat)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.Predict(OpenCvSharp.Mat)] Unknown reference link target &#39;T:DeploySharp.Data.Result&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAndDrawing(OpenCvSharp.Mat)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAndDrawing(OpenCvSharp.Mat)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAndDrawing(OpenCvSharp.Mat)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
@@ -480,19 +459,607 @@ SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAsync
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAsync(OpenCvSharp.Mat)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAsync(OpenCvSharp.Mat)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.PredictAsync(OpenCvSharp.Mat)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
-SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.PredictAsync(OpenCvSharp.Mat)] Unknown reference link target &#39;T:DeploySharp.Data.Result&#39;.
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAsyncAndDrawing(OpenCvSharp.Mat)] Missing &lt;summary&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAsyncAndDrawing(OpenCvSharp.Mat)] Missing &lt;returns&gt; documentation
 SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Pipeline.PredictAsyncAndDrawing(OpenCvSharp.Mat)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.PredictAsyncAndDrawing(OpenCvSharp.Mat)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
 SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Pipeline.PredictAsyncAndDrawing(OpenCvSharp.Mat)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
-Processed 24 topic(s)
-61 warning(s)
-CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 3 of 15.
-CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 3 of 30.
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Common.ModelInferenceProfiler.maxRecordCount] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Common.ModelInferenceProfiler.records] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Data.AnomalySegResult] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:DeploySharp.Data.AnomalySegResult.RawMask] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToCvPoint(SixLabors.ImageSharp.Point)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Point&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToCvPointF(SixLabors.ImageSharp.PointF)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PointF&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToCvRect(SixLabors.ImageSharp.Rectangle)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Rectangle&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToCvSize(SixLabors.ImageSharp.Size)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Size&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToCvSizeF(SixLabors.ImageSharp.SizeF)] Unknown reference link target &#39;T:SixLabors.ImageSharp.SizeF&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToImage(DeploySharp.Data.ImageDataB)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToImage(DeploySharp.Data.ImageDataB)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToImageDataB(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToImageDataB(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToImageDataB(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToImageDataB(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24})] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToPoint(DeploySharp.Data.Point)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Point&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToPointF(DeploySharp.Data.PointF)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PointF&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToRect(DeploySharp.Data.Rect)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Rectangle&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToSize(DeploySharp.Data.Size)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Size&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToSizeF(DeploySharp.Data.SizeF)] Unknown reference link target &#39;T:SixLabors.ImageSharp.SizeF&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToCvPoint(OpenCvSharp.Point)] Unknown reference link target &#39;T:OpenCvSharp.Point&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToCvPointF(OpenCvSharp.Point2f)] Unknown reference link target &#39;T:OpenCvSharp.Point2f&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToCvRect(OpenCvSharp.Rect)] Unknown reference link target &#39;T:OpenCvSharp.Rect&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToCvRotatedRect(OpenCvSharp.RotatedRect)] Unknown reference link target &#39;T:OpenCvSharp.RotatedRect&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToCvSize(OpenCvSharp.Size)] Unknown reference link target &#39;T:OpenCvSharp.Size&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToCvSizeF(OpenCvSharp.Size2f)] Unknown reference link target &#39;T:OpenCvSharp.Size2f&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToImageDataB(OpenCvSharp.Mat)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToImageDataB(OpenCvSharp.Mat)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToImageDataF(OpenCvSharp.Mat)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToImageDataF(OpenCvSharp.Mat)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToMat(DeploySharp.Data.ImageDataB)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToMat(DeploySharp.Data.ImageDataF)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataExtensions.ToRotatedRect(DeploySharp.Data.RotatedRect)] Unknown reference link target &#39;T:OpenCvSharp.RotatedRect&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.ImageProcessToDataTensor(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Model.IConfig,DeploySharp.Data.ImageAdjustmentParam@)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.ImageProcessToDataTensor(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Model.IConfig,DeploySharp.Data.ImageAdjustmentParam@)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.ImageToFloatArray(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},System.Boolean)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.ImageToFloatArray(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},System.Boolean)] Missing &lt;param name=&quot;image&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.ImageToFloatArray(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},System.Boolean)] Missing &lt;param name=&quot;normalize&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.ImageToFloatArray(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},System.Boolean)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.ImageToFloatArray(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},System.Boolean)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.ImageNormalizationType,DeploySharp.Data.NormalizationParams)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.ImageNormalizationType,DeploySharp.Data.NormalizationParams)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},System.Boolean)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},System.Boolean)] Missing &lt;param name=&quot;image&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},System.Boolean)] Missing &lt;param name=&quot;isScale&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},System.Boolean)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},System.Boolean)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},System.Single[],System.Single[],System.Boolean)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},System.Single[],System.Single[],System.Boolean)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.ProcessToFloat(System.Object,DeploySharp.Data.Size,DeploySharp.Data.DataProcessorConfig)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.ProcessToFloat(System.Object,DeploySharp.Data.Size,DeploySharp.Data.DataProcessorConfig)] Missing &lt;param name=&quot;input&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.ProcessToFloat(System.Object,DeploySharp.Data.Size,DeploySharp.Data.DataProcessorConfig)] Missing &lt;param name=&quot;size&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.ProcessToFloat(System.Object,DeploySharp.Data.Size,DeploySharp.Data.DataProcessorConfig)] Missing &lt;param name=&quot;processorConfig&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Resize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.Size,DeploySharp.Data.ImageResizeMode)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Resize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.Size,DeploySharp.Data.ImageResizeMode)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Resize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.Size,DeploySharp.Data.ImageResizeMode)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Resize(SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.Size,DeploySharp.Data.ImageResizeMode)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.ImageProcessToDataTensor(OpenCvSharp.Mat,DeploySharp.Model.IConfig,DeploySharp.Data.ImageAdjustmentParam@)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(OpenCvSharp.Mat,DeploySharp.Data.ImageNormalizationType,DeploySharp.Data.NormalizationParams)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(OpenCvSharp.Mat,System.Boolean)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(OpenCvSharp.Mat,System.Boolean)] Missing &lt;param name=&quot;im&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(OpenCvSharp.Mat,System.Boolean)] Missing &lt;param name=&quot;isScale&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(OpenCvSharp.Mat,System.Boolean)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Normalize(OpenCvSharp.Mat,System.Single[],System.Single[],System.Boolean)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.CvDataProcessor.Resize(OpenCvSharp.Mat,DeploySharp.Data.Size,DeploySharp.Data.ImageResizeMode,OpenCvSharp.InterpolationFlags)] Missing &lt;param name=&quot;interpolation&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Resize(OpenCvSharp.Mat,DeploySharp.Data.Size,DeploySharp.Data.ImageResizeMode,OpenCvSharp.InterpolationFlags)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Resize(OpenCvSharp.Mat,DeploySharp.Data.Size,DeploySharp.Data.ImageResizeMode,OpenCvSharp.InterpolationFlags)] Unknown reference link target &#39;T:OpenCvSharp.InterpolationFlags&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.CvDataProcessor.Resize(OpenCvSharp.Mat,DeploySharp.Data.Size,DeploySharp.Data.ImageResizeMode,OpenCvSharp.InterpolationFlags)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.DataTensor._disposed] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.DataTensor._nodes] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.DataTensor.AddNode(System.String,System.Int32,DeploySharp.Data.TensorType,System.Array,System.Int32[],System.Type)] Unknown reference link target &#39;!:ArgumentNullbrellaException&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.DataTensor.AddNode(System.String,System.Int32,DeploySharp.Data.TensorType,System.Array,System.Int32[],System.Type)] Invalid reference link target &#39;!:ArgumentNullbrellaException&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.DetResult] Unknown reference link target &#39;!:ResultType.Detectiony&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.DetResult] Invalid reference link target &#39;!:ResultType.Detectiony&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.DetResult.Clone] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.Deconstruct(DeploySharp.Data.Pair{System.Int32,System.Int32}@,DeploySharp.Data.Pair{System.Single,System.Single}@,DeploySharp.Data.Size@,DeploySharp.Data.Size@)] Missing &lt;param name=&quot;padding&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.Deconstruct(DeploySharp.Data.Pair{System.Int32,System.Int32}@,DeploySharp.Data.Pair{System.Single,System.Single}@,DeploySharp.Data.Size@,DeploySharp.Data.Size@)] Missing &lt;param name=&quot;ratio&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.Deconstruct(DeploySharp.Data.Pair{System.Int32,System.Int32}@,DeploySharp.Data.Pair{System.Single,System.Single}@,DeploySharp.Data.Size@,DeploySharp.Data.Size@)] Missing &lt;param name=&quot;rowImgSize&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.Deconstruct(DeploySharp.Data.Pair{System.Int32,System.Int32}@,DeploySharp.Data.Pair{System.Single,System.Single}@,DeploySharp.Data.Size@,DeploySharp.Data.Size@)] Missing &lt;param name=&quot;targetImgSize&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.Equals(DeploySharp.Data.ImageAdjustmentParam)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.Equals(DeploySharp.Data.ImageAdjustmentParam)] Missing &lt;param name=&quot;other&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.Equals(System.Object)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.Equals(System.Object)] Missing &lt;param name=&quot;obj&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.op_Equality(DeploySharp.Data.ImageAdjustmentParam,DeploySharp.Data.ImageAdjustmentParam)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.op_Equality(DeploySharp.Data.ImageAdjustmentParam,DeploySharp.Data.ImageAdjustmentParam)] Missing &lt;param name=&quot;left&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.op_Equality(DeploySharp.Data.ImageAdjustmentParam,DeploySharp.Data.ImageAdjustmentParam)] Missing &lt;param name=&quot;right&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.op_Inequality(DeploySharp.Data.ImageAdjustmentParam,DeploySharp.Data.ImageAdjustmentParam)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.op_Inequality(DeploySharp.Data.ImageAdjustmentParam,DeploySharp.Data.ImageAdjustmentParam)] Missing &lt;param name=&quot;left&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.op_Inequality(DeploySharp.Data.ImageAdjustmentParam,DeploySharp.Data.ImageAdjustmentParam)] Missing &lt;param name=&quot;right&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageAdjustmentParam.ToString] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.ImageData`1.buffer] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.ImageData`1.channels] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.ImageData`1.format] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetChannelPixelHWC(System.Int32,System.Int32,System.Int32)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetChannelPixelHWC(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetChannelPixelHWC(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;x&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetChannelPixelHWC(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;channel&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetCHWIndex(System.Int32,System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetCHWIndex(System.Int32,System.Int32,System.Int32)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetCHWIndex(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;channel&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetCHWIndex(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetCHWIndex(System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;x&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetHWCIndex(System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetHWCIndex(System.Int32,System.Int32)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetHWCIndex(System.Int32,System.Int32)] Missing &lt;param name=&quot;y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetHWCIndex(System.Int32,System.Int32)] Missing &lt;param name=&quot;x&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetRawData] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ImageData`1.GetRawData] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.ImageData`1.height] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.ImageData`1.width] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.ImageDataB] Unknown reference link target &#39;!:ImageData&lt;byte&gt;&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.ImageDataB] Invalid reference link target &#39;!:ImageData&lt;byte&gt;&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.ImageDataB] Unknown reference link target &#39;!:ImageData&lt;byte&gt;&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.ImageDataB] Invalid reference link target &#39;!:ImageData&lt;byte&gt;&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.ImageDataF] Unknown reference link target &#39;!:ImageData&lt;float&gt;&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.ImageDataF] Invalid reference link target &#39;!:ImageData&lt;float&gt;&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.ImageDataF] Unknown reference link target &#39;!:ImageData&lt;float&gt;&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.ImageDataF] Invalid reference link target &#39;!:ImageData&lt;float&gt;&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.KeyPointResult.Clone] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.NodeData.GetElementSize(System.Type)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.NodeData.GetElementSize(System.Type)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.NodeData.GetElementSize(System.Type)] Missing &lt;param name=&quot;type&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.NormalizationParams.Clone] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.NormalizationParamsFactory._presets] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ObbNonMaxSuppression.CalculateIntersectionOverUnion(DeploySharp.Data.BoundingBox,DeploySharp.Data.BoundingBox)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ObbNonMaxSuppression.CalculateIntersectionOverUnion(DeploySharp.Data.BoundingBox,DeploySharp.Data.BoundingBox)] Missing &lt;param name=&quot;boxA&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ObbNonMaxSuppression.CalculateIntersectionOverUnion(DeploySharp.Data.BoundingBox,DeploySharp.Data.BoundingBox)] Missing &lt;param name=&quot;boxB&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.ObbResult.Clone] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Pair`2.op_Implicit(DeploySharp.Data.Pair{`0,`1})~System.ValueTuple{`0,`1}] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Pair`2.op_Implicit(System.ValueTuple{`0,`1})~DeploySharp.Data.Pair{`0,`1}] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.#ctor(System.Int32,System.Int32)] Missing &lt;param name=&quot;X&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.#ctor(System.Int32,System.Int32)] Missing &lt;param name=&quot;Y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.Equals(DeploySharp.Data.Point)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.Equals(DeploySharp.Data.Point)] Missing &lt;param name=&quot;other&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_Addition(DeploySharp.Data.Point,DeploySharp.Data.Point)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_Addition(DeploySharp.Data.Point,DeploySharp.Data.Point)] Missing &lt;param name=&quot;p1&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_Addition(DeploySharp.Data.Point,DeploySharp.Data.Point)] Missing &lt;param name=&quot;p2&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_Multiply(DeploySharp.Data.Point,System.Double)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_Multiply(DeploySharp.Data.Point,System.Double)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_Multiply(DeploySharp.Data.Point,System.Double)] Missing &lt;param name=&quot;scale&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_Subtraction(DeploySharp.Data.Point,DeploySharp.Data.Point)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_Subtraction(DeploySharp.Data.Point,DeploySharp.Data.Point)] Missing &lt;param name=&quot;p1&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_Subtraction(DeploySharp.Data.Point,DeploySharp.Data.Point)] Missing &lt;param name=&quot;p2&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_UnaryNegation(DeploySharp.Data.Point)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_UnaryNegation(DeploySharp.Data.Point)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_UnaryPlus(DeploySharp.Data.Point)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Point.op_UnaryPlus(DeploySharp.Data.Point)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.#ctor(System.Double,System.Double)] Missing &lt;param name=&quot;X&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.#ctor(System.Double,System.Double)] Missing &lt;param name=&quot;Y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_Addition(DeploySharp.Data.PointD,DeploySharp.Data.PointD)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_Addition(DeploySharp.Data.PointD,DeploySharp.Data.PointD)] Missing &lt;param name=&quot;p1&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_Addition(DeploySharp.Data.PointD,DeploySharp.Data.PointD)] Missing &lt;param name=&quot;p2&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_Multiply(DeploySharp.Data.PointD,System.Double)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_Multiply(DeploySharp.Data.PointD,System.Double)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_Multiply(DeploySharp.Data.PointD,System.Double)] Missing &lt;param name=&quot;scale&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_Subtraction(DeploySharp.Data.PointD,DeploySharp.Data.PointD)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_Subtraction(DeploySharp.Data.PointD,DeploySharp.Data.PointD)] Missing &lt;param name=&quot;p1&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_Subtraction(DeploySharp.Data.PointD,DeploySharp.Data.PointD)] Missing &lt;param name=&quot;p2&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_UnaryNegation(DeploySharp.Data.PointD)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_UnaryNegation(DeploySharp.Data.PointD)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_UnaryPlus(DeploySharp.Data.PointD)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointD.op_UnaryPlus(DeploySharp.Data.PointD)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.#ctor(System.Single,System.Single)] Missing &lt;param name=&quot;X&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.#ctor(System.Single,System.Single)] Missing &lt;param name=&quot;Y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_Addition(DeploySharp.Data.PointF,DeploySharp.Data.PointF)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_Addition(DeploySharp.Data.PointF,DeploySharp.Data.PointF)] Missing &lt;param name=&quot;p1&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_Addition(DeploySharp.Data.PointF,DeploySharp.Data.PointF)] Missing &lt;param name=&quot;p2&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_Multiply(DeploySharp.Data.PointF,System.Double)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_Multiply(DeploySharp.Data.PointF,System.Double)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_Multiply(DeploySharp.Data.PointF,System.Double)] Missing &lt;param name=&quot;scale&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_Subtraction(DeploySharp.Data.PointF,DeploySharp.Data.PointF)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_Subtraction(DeploySharp.Data.PointF,DeploySharp.Data.PointF)] Missing &lt;param name=&quot;p1&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_Subtraction(DeploySharp.Data.PointF,DeploySharp.Data.PointF)] Missing &lt;param name=&quot;p2&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_UnaryNegation(DeploySharp.Data.PointF)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_UnaryNegation(DeploySharp.Data.PointF)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_UnaryPlus(DeploySharp.Data.PointF)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.PointF.op_UnaryPlus(DeploySharp.Data.PointF)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.#ctor(System.Int32,System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;X&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.#ctor(System.Int32,System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;Y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.#ctor(System.Int32,System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;Width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.#ctor(System.Int32,System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;Height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.Add(DeploySharp.Data.Point)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.Add(DeploySharp.Data.Point)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.Add(DeploySharp.Data.Size)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.Add(DeploySharp.Data.Size)] Missing &lt;param name=&quot;size&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.Equals(DeploySharp.Data.Rect)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.Equals(DeploySharp.Data.Rect)] Missing &lt;param name=&quot;other&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.FromLTRB(System.Int32,System.Int32,System.Int32,System.Int32)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.FromLTRB(System.Int32,System.Int32,System.Int32,System.Int32)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.FromLTRB(System.Int32,System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;left&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.FromLTRB(System.Int32,System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;top&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.FromLTRB(System.Int32,System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;right&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.FromLTRB(System.Int32,System.Int32,System.Int32,System.Int32)] Missing &lt;param name=&quot;bottom&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.Rect.Height] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_Addition(DeploySharp.Data.Rect,DeploySharp.Data.Point)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_Addition(DeploySharp.Data.Rect,DeploySharp.Data.Point)] Missing &lt;param name=&quot;rect&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_Addition(DeploySharp.Data.Rect,DeploySharp.Data.Point)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_Addition(DeploySharp.Data.Rect,DeploySharp.Data.Size)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_Addition(DeploySharp.Data.Rect,DeploySharp.Data.Size)] Missing &lt;param name=&quot;rect&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_Addition(DeploySharp.Data.Rect,DeploySharp.Data.Size)] Missing &lt;param name=&quot;size&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_BitwiseAnd(DeploySharp.Data.Rect,DeploySharp.Data.Rect)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_BitwiseAnd(DeploySharp.Data.Rect,DeploySharp.Data.Rect)] Missing &lt;param name=&quot;a&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_BitwiseAnd(DeploySharp.Data.Rect,DeploySharp.Data.Rect)] Missing &lt;param name=&quot;b&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_BitwiseOr(DeploySharp.Data.Rect,DeploySharp.Data.Rect)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_BitwiseOr(DeploySharp.Data.Rect,DeploySharp.Data.Rect)] Missing &lt;param name=&quot;a&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_BitwiseOr(DeploySharp.Data.Rect,DeploySharp.Data.Rect)] Missing &lt;param name=&quot;b&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_Subtraction(DeploySharp.Data.Rect,DeploySharp.Data.Point)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_Subtraction(DeploySharp.Data.Rect,DeploySharp.Data.Point)] Missing &lt;param name=&quot;rect&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_Subtraction(DeploySharp.Data.Rect,DeploySharp.Data.Point)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_Subtraction(DeploySharp.Data.Rect,DeploySharp.Data.Size)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_Subtraction(DeploySharp.Data.Rect,DeploySharp.Data.Size)] Missing &lt;param name=&quot;rect&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.op_Subtraction(DeploySharp.Data.Rect,DeploySharp.Data.Size)] Missing &lt;param name=&quot;size&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.Subtract(DeploySharp.Data.Point)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.Subtract(DeploySharp.Data.Point)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.Subtract(DeploySharp.Data.Size)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Rect.Subtract(DeploySharp.Data.Size)] Missing &lt;param name=&quot;size&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.Rect.Width] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.#ctor(System.Double,System.Double,System.Double,System.Double)] Missing &lt;param name=&quot;X&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.#ctor(System.Double,System.Double,System.Double,System.Double)] Missing &lt;param name=&quot;Y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.#ctor(System.Double,System.Double,System.Double,System.Double)] Missing &lt;param name=&quot;Width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.#ctor(System.Double,System.Double,System.Double,System.Double)] Missing &lt;param name=&quot;Height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.Add(DeploySharp.Data.PointD)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.Add(DeploySharp.Data.PointD)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.Equals(DeploySharp.Data.Rect)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.Equals(DeploySharp.Data.Rect)] Missing &lt;param name=&quot;other&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.FromLTRB(System.Double,System.Double,System.Double,System.Double)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.FromLTRB(System.Double,System.Double,System.Double,System.Double)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.FromLTRB(System.Double,System.Double,System.Double,System.Double)] Missing &lt;param name=&quot;left&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.FromLTRB(System.Double,System.Double,System.Double,System.Double)] Missing &lt;param name=&quot;top&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.FromLTRB(System.Double,System.Double,System.Double,System.Double)] Missing &lt;param name=&quot;right&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.FromLTRB(System.Double,System.Double,System.Double,System.Double)] Missing &lt;param name=&quot;bottom&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.op_Addition(DeploySharp.Data.RectD,DeploySharp.Data.PointD)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.op_Addition(DeploySharp.Data.RectD,DeploySharp.Data.PointD)] Missing &lt;param name=&quot;rect&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.op_Addition(DeploySharp.Data.RectD,DeploySharp.Data.PointD)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.op_BitwiseAnd(DeploySharp.Data.RectD,DeploySharp.Data.RectD)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.op_BitwiseAnd(DeploySharp.Data.RectD,DeploySharp.Data.RectD)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.op_BitwiseAnd(DeploySharp.Data.RectD,DeploySharp.Data.RectD)] Missing &lt;param name=&quot;a&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.op_BitwiseAnd(DeploySharp.Data.RectD,DeploySharp.Data.RectD)] Missing &lt;param name=&quot;b&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.op_Subtraction(DeploySharp.Data.RectD,DeploySharp.Data.PointD)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.op_Subtraction(DeploySharp.Data.RectD,DeploySharp.Data.PointD)] Missing &lt;param name=&quot;rect&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.op_Subtraction(DeploySharp.Data.RectD,DeploySharp.Data.PointD)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.Subtract(DeploySharp.Data.PointD)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectD.Subtract(DeploySharp.Data.PointD)] Missing &lt;param name=&quot;pt&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectF.#ctor(System.Single,System.Single,System.Single,System.Single)] Missing &lt;param name=&quot;X&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectF.#ctor(System.Single,System.Single,System.Single,System.Single)] Missing &lt;param name=&quot;Y&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectF.#ctor(System.Single,System.Single,System.Single,System.Single)] Missing &lt;param name=&quot;Width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectF.#ctor(System.Single,System.Single,System.Single,System.Single)] Missing &lt;param name=&quot;Height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectF.op_BitwiseAnd(DeploySharp.Data.RectF,DeploySharp.Data.RectF)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectF.op_BitwiseAnd(DeploySharp.Data.RectF,DeploySharp.Data.RectF)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectF.op_BitwiseAnd(DeploySharp.Data.RectF,DeploySharp.Data.RectF)] Missing &lt;param name=&quot;a&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectF.op_BitwiseAnd(DeploySharp.Data.RectF,DeploySharp.Data.RectF)] Missing &lt;param name=&quot;b&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectNonMaxSuppression.CalculateIntersectionOverUnion(DeploySharp.Data.BoundingBox,DeploySharp.Data.BoundingBox)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectNonMaxSuppression.CalculateIntersectionOverUnion(DeploySharp.Data.BoundingBox,DeploySharp.Data.BoundingBox)] Missing &lt;param name=&quot;boxA&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.RectNonMaxSuppression.CalculateIntersectionOverUnion(DeploySharp.Data.BoundingBox,DeploySharp.Data.BoundingBox)] Missing &lt;param name=&quot;boxB&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.Result._category] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Result.Clone] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Size.#ctor(System.Int32,System.Int32)] Missing &lt;param name=&quot;Width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Size.#ctor(System.Int32,System.Int32)] Missing &lt;param name=&quot;Height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.SizeD.#ctor(System.Double,System.Double)] Missing &lt;param name=&quot;Width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.SizeD.#ctor(System.Double,System.Double)] Missing &lt;param name=&quot;Height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.SizeF.#ctor(System.Single,System.Single)] Missing &lt;param name=&quot;Width&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.SizeF.#ctor(System.Single,System.Single)] Missing &lt;param name=&quot;Height&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Triplet`3.Equals(System.Object)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Triplet`3.Equals(System.Object)] Missing &lt;param name=&quot;obj&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:DeploySharp.Data.VisionColors._ade20kPalette] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgba32&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:DeploySharp.Data.VisionColors._cocoPalette] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgba32&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.VisionColors.GenerateAde20kPalette] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgba32&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.VisionColors.GenerateCocoPalette] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgba32&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.VisionColors.GetBoundingBoxColor(System.Int32,System.Byte)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Color&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.VisionColors.GetInstanceColor(System.Int32,System.Byte)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Color&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.VisionColors.GetMaskColor(System.Int32)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Color&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.VisionColors.HexToScalar(System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.VisionColors.HexToScalar(System.String)] Missing &lt;param name=&quot;hexColor&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.VisionColors.HexToScalar(System.String)] Unknown reference link target &#39;T:OpenCvSharp.Scalar&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawDetResult(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawDetResult(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawDetResult(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawDetResult(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawObbResult(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawObbResult(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawObbResult(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawObbResult(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawPoses(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawPoses(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawPoses(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawPoses(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawSegResult(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawSegResult(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawSegResult(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawSegResult(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.DrawDetResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.DrawDetResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;param name=&quot;options&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawDetResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawDetResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.DrawObbResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.DrawObbResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;param name=&quot;image&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.DrawObbResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;param name=&quot;options&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawObbResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawObbResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.DrawPoses(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.DrawPoses(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;param name=&quot;options&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawPoses(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawPoses(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.DrawSegResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.DrawSegResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.DrawSegResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;param name=&quot;options&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawSegResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.DrawSegResult(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.GetSafeRectangle(OpenCvSharp.Rect,System.Int32,System.Int32)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.GetSafeRectangle(OpenCvSharp.Rect,System.Int32,System.Int32)] Missing &lt;param name=&quot;rect&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.GetSafeRectangle(OpenCvSharp.Rect,System.Int32,System.Int32)] Missing &lt;param name=&quot;imgWidth&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.Visualize.GetSafeRectangle(OpenCvSharp.Rect,System.Int32,System.Int32)] Missing &lt;param name=&quot;imgHeight&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.GetSafeRectangle(OpenCvSharp.Rect,System.Int32,System.Int32)] Unknown reference link target &#39;T:OpenCvSharp.Rect&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.GetSafeRectangle(OpenCvSharp.Rect,System.Int32,System.Int32)] Unknown reference link target &#39;T:OpenCvSharp.Rect&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.Visualize.VisualizeHandler._drawingMethod] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.VisualizeHandler.ExecuteDrawing(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.VisualizeHandler.ExecuteDrawing(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.VisualizeHandler.ExecuteDrawing(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.Visualize.VisualizeHandler.ExecuteDrawing(DeploySharp.Data.Result[],SixLabors.ImageSharp.Image{SixLabors.ImageSharp.PixelFormats.Rgb24},DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.Visualize.VisualizeHandler.VisualizeDelegate] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.Visualize.VisualizeHandler.VisualizeDelegate] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.Visualize.VisualizeHandler.VisualizeDelegate] Unknown reference link target &#39;T:SixLabors.ImageSharp.Image`1&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.Visualize.VisualizeHandler.VisualizeDelegate] Unknown reference link target &#39;T:SixLabors.ImageSharp.PixelFormats.Rgb24&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Data.VisualizeHandler] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.VisualizeHandler.#ctor(DeploySharp.Data.VisualizeHandler.VisualizeDelegate)] Missing &lt;param name=&quot;drawingMethod&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [F:DeploySharp.Data.VisualizeHandler._drawingMethod] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.VisualizeHandler.ExecuteDrawing(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.VisualizeHandler.ExecuteDrawing(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.VisualizeHandler.ExecuteDrawing(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;param name=&quot;results&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.VisualizeHandler.ExecuteDrawing(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;param name=&quot;image&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Data.VisualizeHandler.ExecuteDrawing(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Missing &lt;param name=&quot;options&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.VisualizeHandler.ExecuteDrawing(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.VisualizeHandler.ExecuteDrawing(DeploySharp.Data.Result[],OpenCvSharp.Mat,DeploySharp.Data.VisualizeOptions)] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Data.VisualizeHandler.VisualizeDelegate] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.VisualizeHandler.VisualizeDelegate] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Data.VisualizeHandler.VisualizeDelegate] Unknown reference link target &#39;T:OpenCvSharp.Mat&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:DeploySharp.Data.VisualizeOptions.FontFamily] Unknown reference link target &#39;T:SixLabors.Fonts.FontFamily&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [P:DeploySharp.Data.VisualizeOptions.FontType] Unknown reference link target &#39;T:SixLabors.Fonts.Font&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.VisualizeOptions.GetDefaultFontFamily] Unknown reference link target &#39;T:SixLabors.Fonts.FontFamily&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Data.VisualizeOptions.GetFontHeight(SixLabors.Fonts.Font)] Unknown reference link target &#39;T:SixLabors.Fonts.Font&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [P:DeploySharp.Data.VisualizeOptions.Colors] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:DeploySharp.Data.VisualizeOptions.KeyPointMinConfidence] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:DeploySharp.Data.VisualizeOptions.MaskMinConfidence] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.CreateInvalidProviderException(System.String,System.String)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.CreateInvalidProviderException(System.String,System.String)] Missing &lt;param name=&quot;deviceType&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.CreateInvalidProviderException(System.String,System.String)] Missing &lt;param name=&quot;requiredProvider&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.ExecuteModelInference(System.Collections.Generic.Dictionary{System.String,Microsoft.ML.OnnxRuntime.OrtValue})] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.ExecuteModelInference(System.Collections.Generic.Dictionary{System.String,Microsoft.ML.OnnxRuntime.OrtValue})] Missing &lt;param name=&quot;inputsData&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.PrepareInputTensors(DeploySharp.Data.DataTensor)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.PrepareInputTensors(DeploySharp.Data.DataTensor)] Missing &lt;param name=&quot;inputs&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.ProcessBoolOutput(DeploySharp.Data.DataTensor,System.String,Microsoft.ML.OnnxRuntime.OrtValue,System.Int64[])] Missing &lt;param name=&quot;dataTensor&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.ProcessBoolOutput(DeploySharp.Data.DataTensor,System.String,Microsoft.ML.OnnxRuntime.OrtValue,System.Int64[])] Missing &lt;param name=&quot;outputName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.ProcessBoolOutput(DeploySharp.Data.DataTensor,System.String,Microsoft.ML.OnnxRuntime.OrtValue,System.Int64[])] Missing &lt;param name=&quot;ortValue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.ProcessBoolOutput(DeploySharp.Data.DataTensor,System.String,Microsoft.ML.OnnxRuntime.OrtValue,System.Int64[])] Missing &lt;param name=&quot;shape&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.ProcessIntOutput(DeploySharp.Data.DataTensor,System.String,Microsoft.ML.OnnxRuntime.OrtValue,System.Int64[])] Missing &lt;param name=&quot;dataTensor&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.ProcessIntOutput(DeploySharp.Data.DataTensor,System.String,Microsoft.ML.OnnxRuntime.OrtValue,System.Int64[])] Missing &lt;param name=&quot;outputName&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.ProcessIntOutput(DeploySharp.Data.DataTensor,System.String,Microsoft.ML.OnnxRuntime.OrtValue,System.Int64[])] Missing &lt;param name=&quot;ortValue&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.ProcessIntOutput(DeploySharp.Data.DataTensor,System.String,Microsoft.ML.OnnxRuntime.OrtValue,System.Int64[])] Missing &lt;param name=&quot;shape&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.ProcessOutputTensors(Microsoft.ML.OnnxRuntime.IDisposableReadOnlyCollection{Microsoft.ML.OnnxRuntime.OrtValue})] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OnnxRuntimeInferEngine.ProcessOutputTensors(Microsoft.ML.OnnxRuntime.IDisposableReadOnlyCollection{Microsoft.ML.OnnxRuntime.OrtValue})] Missing &lt;param name=&quot;outputs&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.AnalyzeInputNodes(DeploySharp.Model.IConfig@)] Missing &lt;param name=&quot;config&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.AnalyzeOutputNodes(DeploySharp.Model.IConfig@)] Missing &lt;param name=&quot;config&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:DeploySharp.Engine.OpenVinoInferEngine.compiledModel] Unknown reference link target &#39;T:OpenVinoSharp.CompiledModel&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.CompileModel(DeploySharp.Model.IConfig)] Missing &lt;param name=&quot;config&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:DeploySharp.Engine.OpenVinoInferEngine.core] Unknown reference link target &#39;T:OpenVinoSharp.Core&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:DeploySharp.Engine.OpenVinoInferEngine.inferRequests] Unknown reference link target &#39;T:OpenVinoSharp.InferRequest&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.InitializeInferenceRequests] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:DeploySharp.Engine.OpenVinoInferEngine.inputNodeTypes] Unknown reference link target &#39;T:OpenVinoSharp.OvType&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.IsShapeDynamic(OpenVinoSharp.PartialShape)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.IsShapeDynamic(OpenVinoSharp.PartialShape)] Missing &lt;param name=&quot;shape&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.IsShapeDynamic(OpenVinoSharp.PartialShape)] Unknown reference link target &#39;T:OpenVinoSharp.PartialShape&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:DeploySharp.Engine.OpenVinoInferEngine.model] Unknown reference link target &#39;T:OpenVinoSharp.Model&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:DeploySharp.Engine.OpenVinoInferEngine.outputNodeTypes] Unknown reference link target &#39;T:OpenVinoSharp.OvType&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.ProcessOutputs] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.ProcessOutputTensor(DeploySharp.Data.DataTensor,OpenVinoSharp.Tensor,System.Int32,System.Int32[])] Missing &lt;param name=&quot;result&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.ProcessOutputTensor(DeploySharp.Data.DataTensor,OpenVinoSharp.Tensor,System.Int32,System.Int32[])] Missing &lt;param name=&quot;outputTensor&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.ProcessOutputTensor(DeploySharp.Data.DataTensor,OpenVinoSharp.Tensor,System.Int32,System.Int32[])] Missing &lt;param name=&quot;index&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.ProcessOutputTensor(DeploySharp.Data.DataTensor,OpenVinoSharp.Tensor,System.Int32,System.Int32[])] Missing &lt;param name=&quot;shape&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.ProcessOutputTensor(DeploySharp.Data.DataTensor,OpenVinoSharp.Tensor,System.Int32,System.Int32[])] Unknown reference link target &#39;T:OpenVinoSharp.Tensor&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.SetInputTensors(DeploySharp.Data.DataTensor)] Missing &lt;param name=&quot;inputs&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Engine.OpenVinoInferEngine.ValidateInputTensor(DeploySharp.Data.DataTensor)] Missing &lt;param name=&quot;inputs&quot;/&gt; documentation
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.LayoutSkeleton&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;P:log4net.Layout.LayoutSkeleton.ContentType&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.LayoutSkeleton&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;P:log4net.Layout.PatternLayout.ConversionPattern&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;P:log4net.Layout.LayoutSkeleton.Footer&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.LayoutSkeleton&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;P:log4net.Layout.LayoutSkeleton.Header&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.LayoutSkeleton&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;P:log4net.Layout.LayoutSkeleton.IgnoresException&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.LayoutSkeleton&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;M:log4net.Layout.PatternLayout.ActivateOptions&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;M:log4net.Layout.PatternLayout.AddConverter(log4net.Util.ConverterInfo)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;M:log4net.Layout.PatternLayout.AddConverter(System.String,System.Type)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;M:log4net.Layout.PatternLayout.CreatePatternParser(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;M:log4net.Layout.LayoutSkeleton.Format(log4net.Core.LoggingEvent)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.LayoutSkeleton&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;M:log4net.Layout.PatternLayout.Format(System.IO.TextWriter,log4net.Core.LoggingEvent)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;M:log4net.Layout.PatternLayout.ActivateOptions&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;M:log4net.Layout.PatternLayout.AddConverter(log4net.Util.ConverterInfo)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;M:log4net.Layout.PatternLayout.AddConverter(System.String,System.Type)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;M:log4net.Layout.PatternLayout.CreatePatternParser(System.String)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;M:log4net.Layout.LayoutSkeleton.Format(log4net.Core.LoggingEvent)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.LayoutSkeleton&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;M:log4net.Layout.PatternLayout.Format(System.IO.TextWriter,log4net.Core.LoggingEvent)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;P:log4net.Layout.LayoutSkeleton.ContentType&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.LayoutSkeleton&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;P:log4net.Layout.PatternLayout.ConversionPattern&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.PatternLayout&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;P:log4net.Layout.LayoutSkeleton.Footer&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.LayoutSkeleton&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;P:log4net.Layout.LayoutSkeleton.Header&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.LayoutSkeleton&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;P:log4net.Layout.LayoutSkeleton.IgnoresException&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.CustomPatternLayout] Unknown reference link target &#39;T:log4net.Layout.LayoutSkeleton&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Layout.Pattern.PatternLayoutConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;P:log4net.Util.PatternConverter.FormattingInfo&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;P:log4net.Layout.Pattern.PatternLayoutConverter.IgnoresException&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Layout.Pattern.PatternLayoutConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;P:log4net.Util.PatternConverter.Next&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;P:log4net.Util.PatternConverter.Option&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;P:log4net.Util.PatternConverter.Properties&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;M:log4net.Layout.Pattern.PatternLayoutConverter.Convert(System.IO.TextWriter,log4net.Core.LoggingEvent)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;M:log4net.Layout.Pattern.PatternLayoutConverter.Convert(System.IO.TextWriter,System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Layout.Pattern.PatternLayoutConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;M:log4net.Util.PatternConverter.Format(System.IO.TextWriter,System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;M:log4net.Util.PatternConverter.SetNext(log4net.Util.PatternConverter)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;M:log4net.Layout.Pattern.PatternLayoutConverter.Convert(System.IO.TextWriter,log4net.Core.LoggingEvent)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;M:log4net.Layout.Pattern.PatternLayoutConverter.Convert(System.IO.TextWriter,System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Layout.Pattern.PatternLayoutConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;M:log4net.Util.PatternConverter.Format(System.IO.TextWriter,System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;M:log4net.Util.PatternConverter.SetNext(log4net.Util.PatternConverter)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Methods.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;P:log4net.Util.PatternConverter.FormattingInfo&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;P:log4net.Layout.Pattern.PatternLayoutConverter.IgnoresException&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Layout.Pattern.PatternLayoutConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;P:log4net.Util.PatternConverter.Next&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;P:log4net.Util.PatternConverter.Option&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;P:log4net.Util.PatternConverter.Properties&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Properties.T:DeploySharp.Log.FileNamePatternConverter] Unknown reference link target &#39;T:log4net.Util.PatternConverter&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [Overload:DeploySharp.Log.FileNamePatternConverter.Convert] Unknown reference link target &#39;M:log4net.Layout.Pattern.PatternLayoutConverter.Convert(System.IO.TextWriter,System.Object)&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Log.FileNamePatternConverter.Convert(System.IO.TextWriter,log4net.Core.LoggingEvent)] Unknown reference link target &#39;T:log4net.Core.LoggingEvent&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [M:DeploySharp.Log.LoggerManager.ConvertLevel(DeploySharp.Log.LogLevel)] Unknown reference link target &#39;T:log4net.Core.Level&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:DeploySharp.Log.LoggerManager.ProjectMainLogger] Unknown reference link target &#39;T:log4net.ILog&#39;.
+SHFB: Warning BE0066: ResolveReferenceLinksComponent: [F:DeploySharp.Log.MyLogger.Log] Unknown reference link target &#39;T:log4net.ILog&#39;.
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.AnomalibSegModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.AnomalibSegModel.#ctor(DeploySharp.Model.AnomalibSegConfig)] Missing &lt;param name=&quot;config&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.AnomalibSegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.AnomalibSegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.AnomalibSegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.AnomalibSegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.IConfig] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:DeploySharp.Model.IConfig.InputNames] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:DeploySharp.Model.IConfig.InputSizes] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [P:DeploySharp.Model.IConfig.OutputSizes] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov5SegModel.Lerp(System.Single,System.Single,System.Single)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov5SegModel.Lerp(System.Single,System.Single,System.Single)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov5SegModel.Lerp(System.Single,System.Single,System.Single)] Missing &lt;param name=&quot;a&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov5SegModel.Lerp(System.Single,System.Single,System.Single)] Missing &lt;param name=&quot;b&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov5SegModel.Lerp(System.Single,System.Single,System.Single)] Missing &lt;param name=&quot;t&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov5SegModel.Sigmoid(System.Single)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov5SegModel.Sigmoid(System.Single)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov5SegModel.Sigmoid(System.Single)] Missing &lt;param name=&quot;value&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.IYolov6DetModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov6DetModel.#ctor(DeploySharp.Model.Yolov6DetConfig)] Missing &lt;param name=&quot;config&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov8SegModel.Lerp(System.Single,System.Single,System.Single)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov8SegModel.Lerp(System.Single,System.Single,System.Single)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov8SegModel.Lerp(System.Single,System.Single,System.Single)] Missing &lt;param name=&quot;a&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov8SegModel.Lerp(System.Single,System.Single,System.Single)] Missing &lt;param name=&quot;b&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov8SegModel.Lerp(System.Single,System.Single,System.Single)] Missing &lt;param name=&quot;t&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov8SegModel.Sigmoid(System.Single)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov8SegModel.Sigmoid(System.Single)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.IYolov8SegModel.Sigmoid(System.Single)] Missing &lt;param name=&quot;value&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.YoloConfig] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov10DetModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov10DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov10DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov10DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov10DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov11DetModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov11ObbModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11ObbModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11ObbModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11ObbModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11ObbModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov11PoseModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11PoseModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11PoseModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11PoseModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11PoseModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov11SegModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov11SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov12DetModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov12DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov12DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov12DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov12DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov13DetConfig] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetConfig.#ctor(System.String)] Missing &lt;param name=&quot;modelPath&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetConfig.#ctor(System.String,DeploySharp.Engine.InferenceBackend,DeploySharp.Engine.DeviceType,System.Single,System.Single,System.Int32,DeploySharp.Data.ImageResizeMode,DeploySharp.Data.ImageNormalizationType)] Missing &lt;param name=&quot;modelPath&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetConfig.#ctor(System.String,DeploySharp.Engine.InferenceBackend,DeploySharp.Engine.DeviceType,System.Single,System.Single,System.Int32,DeploySharp.Data.ImageResizeMode,DeploySharp.Data.ImageNormalizationType)] Missing &lt;param name=&quot;inferenceBackend&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetConfig.#ctor(System.String,DeploySharp.Engine.InferenceBackend,DeploySharp.Engine.DeviceType,System.Single,System.Single,System.Int32,DeploySharp.Data.ImageResizeMode,DeploySharp.Data.ImageNormalizationType)] Missing &lt;param name=&quot;deviceType&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetConfig.#ctor(System.String,DeploySharp.Engine.InferenceBackend,DeploySharp.Engine.DeviceType,System.Single,System.Single,System.Int32,DeploySharp.Data.ImageResizeMode,DeploySharp.Data.ImageNormalizationType)] Missing &lt;param name=&quot;confidenceThreshold&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetConfig.#ctor(System.String,DeploySharp.Engine.InferenceBackend,DeploySharp.Engine.DeviceType,System.Single,System.Single,System.Int32,DeploySharp.Data.ImageResizeMode,DeploySharp.Data.ImageNormalizationType)] Missing &lt;param name=&quot;nmsThreshold&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetConfig.#ctor(System.String,DeploySharp.Engine.InferenceBackend,DeploySharp.Engine.DeviceType,System.Single,System.Single,System.Int32,DeploySharp.Data.ImageResizeMode,DeploySharp.Data.ImageNormalizationType)] Missing &lt;param name=&quot;inferBatch&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetConfig.#ctor(System.String,DeploySharp.Engine.InferenceBackend,DeploySharp.Engine.DeviceType,System.Single,System.Single,System.Int32,DeploySharp.Data.ImageResizeMode,DeploySharp.Data.ImageNormalizationType)] Missing &lt;param name=&quot;resizeMode&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetConfig.#ctor(System.String,DeploySharp.Engine.InferenceBackend,DeploySharp.Engine.DeviceType,System.Single,System.Single,System.Int32,DeploySharp.Data.ImageResizeMode,DeploySharp.Data.ImageNormalizationType)] Missing &lt;param name=&quot;normalizationType&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov13DetModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov13DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov5DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov5DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov5DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov5DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov5SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov5SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov5SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov5SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov6DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov6DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov6DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov6DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov7DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov7DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov7DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov7DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov8DetModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov8ObbModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8ObbModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8ObbModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8ObbModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8ObbModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov8PoseModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8PoseModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8PoseModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8PoseModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8PoseModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov8SegModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov8SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov9DetModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov9DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov9DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov9DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov9DetModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [T:DeploySharp.Model.Yolov9SegModel] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov9SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;summary&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov9SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;returns&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov9SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;img&quot;/&gt; documentation
+SHFB: Warning BE0066: ShowMissingComponent: [M:DeploySharp.Model.Yolov9SegModel.Preprocess(System.Object,DeploySharp.Data.ImageAdjustmentParam@)] Missing &lt;param name=&quot;imageAdjustmentParam&quot;/&gt; documentation
+Processed 1306 topic(s)
+627 warning(s)
+CopyFromIndexComponent: &quot;reflection&quot; in-memory cache entries used: 9 of 15.
+CopyFromIndexComponent: &quot;comments&quot; in-memory cache entries used: 5 of 30.
+SaveComponent: Waiting for the document writer task to finish (7 Website API file(s) remaining)...
 <plugIn name="Website Table of Contents Generator" behavior="After" priority="1000">
 Generating TOC fragment files
-</plugIn>    Last step completed in 00:00:04.9198
+</plugIn>    Last step completed in 00:00:13.1430
 </buildStep>
 <buildStep step="CopyStandardHelpContent">
 Copying standard help content...
@@ -528,26 +1095,30 @@ C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Defaul
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.inc.php -&gt; E:\GitSpace\DeploySharp\docs\shfb\Help_cn\Working\Output\Website\SearchHelp.inc.php
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\SearchHelp.php -&gt; E:\GitSpace\DeploySharp\docs\shfb\Help_cn\Working\Output\Website\SearchHelp.php
 C:\Program Files (x86)\EWSoftware\Sandcastle Help File Builder\Components\Default2022\RootWebsiteContent\Web.Config -&gt; E:\GitSpace\DeploySharp\docs\shfb\Help_cn\Working\Output\Website\Web.Config
-    Last step completed in 00:00:00.0340
+    Last step completed in 00:00:00.0230
 </buildStep>
 <buildStep step="GenerateFullTextIndex">
 Generating full-text index for the website...
 
-    Last step completed in 00:00:00.0250
+    Last step completed in 00:00:00.4080
 </buildStep>
 <buildStep step="CopyingWebsiteFiles">
 Copying website files to output folder...
 
-Copied 133 files for the website content
-    Last step completed in 00:00:00.0860
+Copied 500 files
+Copied 1000 files
+Copied 1500 files
+Copied 2000 files
+Copied 2066 files for the website content
+    Last step completed in 00:00:01.0917
 </buildStep>
 <buildStep step="CleanIntermediates">
 Removing intermediate files...
-    Last step completed in 00:00:00.0700
+    Last step completed in 00:00:00.1885
 </buildStep>
 <buildStep step="Completed">
 
-Build completed successfully at 2025/10/2 0:52:02.  Total time: 00:00:10.3242
+Build completed successfully at 2025/10/2 1:23:53.  Total time: 00:00:20.6474
 
 </buildStep>
 </shfbBuild>

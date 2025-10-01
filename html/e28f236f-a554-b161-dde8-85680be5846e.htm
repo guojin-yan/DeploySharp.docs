@@ -1,0 +1,135 @@
+﻿<!DOCTYPE html ><html lang="zh-CN"><head><meta charset="utf-8" /><meta name="viewport" content="width=device-width, initial-scale=1" /><link rel="shortcut icon" href="../icons/favicon.ico" /><link rel="stylesheet" href="../css/bulma.css" /><link rel="stylesheet" href="../css/font-awesome.min.css" /><link rel="stylesheet" href="../css/presentationStyle.css" /><link rel="stylesheet" href="../css/vs.min.css" /><link rel="stylesheet" href="../css/zh-CN.css" /><script src="../scripts/jquery-3.5.1.min.js"></script><script src="../scripts/clipboard.min.js"></script><script src="../scripts/highlight.min.js"></script><script src="../scripts/presentationStyle.js"></script><title>RectF 结构</title><meta name="Title" content="RectF" /><meta name="Help.Id" content="T:DeploySharp.Data.RectF" /><meta name="Help.ContentType" content="Reference" /><meta name="container" content="DeploySharp.Data" /><meta name="guid" content="e28f236f-a554-b161-dde8-85680be5846e" /><meta name="Description" content="Represents a rectangle structure with single-precision floating-point coordinates and dimensions 表示具有单精度浮点坐标和尺寸的矩形结构" /><meta name="tocFile" content="../toc/IDCA.xml" /></head><body><div class="fixedLayout"><div id="Header" class="fixedHeader"><div class="pageHeader level mb-0 py-2 px-4"><div id="TitleContainer" class="level-left"><div id="DocumentationTitle" class="level-item">JYPPX DeploySharp API Documented</div></div><div id="LangFilterSearchContainer" class="level-right"><div class="level-item"><div class="dropdown is-hoverable"><div class="dropdown-trigger"><button class="button" aria-haspopup="true" aria-controls="dropdown-menu"><span id="CurrentLanguage"></span><span class="icon is-small"><i class="fa fa-angle-down" aria-hidden="true"></i></span></button></div><div class="dropdown-menu" role="menu"><div id="LanguageSelections" class="dropdown-content"><a class="dropdown-item languageFilterItem" data-languageId="cs">C#</a></div></div></div></div><div class="level-item"><form id="SearchForm" action="#" onsubmit="TransferToSearchPage(); return false;"><div class="field"><div class="control has-icons-left"><input id="SearchTerms" class="input" type="text" maxlength="200" placeholder="Search" /><span class="icon is-small is-left"><i class="fa fa-search"></i></span><button id="SearchButton" type="submit" class="is-hidden"></button></div></div></form></div></div></div></div><div class="fixedContent"><div id="HeaderPrelimContainer" class="level my-1 px-2"><div id="HeaderTextContainer" class="level-left"><div class="level-item"><span class="has-text-grey-light">Please use. NET 5,. NET 6, NET 7,. NET 8, NET Framework 4.6, NET Framework 4.61, NET Framework 4.7, NET Framework 4.72, NET Framework 4.8, NET Framework 4.81, and. NET Core 3.1 versions</span></div></div></div><nav class="breadcrumb my-1 px-2 border-bottom" role="navigation"><ul id="TopicBreadcrumbs" /></nav><div id="ContentContainer" class="columns pl-5 pr-5 fixedContent"><div id="ShowHideTOCColumn" class="column is-hidden-tablet"><a id="ShowHideTOC">Show/Hide TOC</a></div><div id="TOCColumn" class="column is-hidden-mobile"><nav class="toc"><ul id="TableOfContents" class="toc-menu" /></nav></div><div id="Resizer" class="is-hidden"></div><div id="TopicContent" class="column content is-7"><h1>Rect<wbr />F 结构</h1><div class="summary">
+            Represents a rectangle structure with single-precision floating-point coordinates and dimensions
+            表示具有单精度浮点坐标和尺寸的矩形结构
+            </div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>Definition</h2><div id="IDBSection"><strong>命名空间：</strong> <a href="c40a0869-d9aa-5bd8-4ede-a30d53f156be.htm">DeploySharp.Data</a><br /><strong>程序集：</strong> DeploySharp (在 DeploySharp.dll 中) 版本：0.0.4+6e8a2e904469617cd59619d666c0e272985c0e33<div class="codeSnippet"><div class="codeHeader"><span class="codeHeaderTitle">C#</span><span class="buttons"><button class="button is-small is-light copyCode" title="复制"><span class="icon is-small"><i class="fa fa-copy"></i></span><span>复制</span></button></span></div><div class="codePanel hljs"><pre xml:space="preserve"><code class="language-cs"><span class="keyword">public</span> <span class="keyword">struct</span> <span class="identifier">RectF</span> : <span class="identifier">IEquatable</span>&lt;<span class="identifier">RectF</span>&gt;</code></pre></div></div><dl class="inheritanceHierarchy"><dt>Inheritance</dt><dd><a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <a href="https://learn.microsoft.com/dotnet/api/system.valuetype" target="_blank" rel="noopener noreferrer">ValueType</a>  <span class="icon is-small"><i class="fa fa-arrow-right"></i></span>  <span class="selflink">RectF</span></dd></dl><dl class="implementsList"><dt>Implements</dt><dd><a href="https://learn.microsoft.com/dotnet/api/system.iequatable-1" target="_blank" rel="noopener noreferrer">IEquatable</a><span id="LST5DD524E_0" data-languageSpecificText="cpp=&lt;|cs=&lt;|fs=&lt;|vb=(Of |nu=("></span><span class="selflink">RectF</span><span id="LST5DD524E_1" data-languageSpecificText="cpp=&gt;|cs=&gt;|fs=&gt;|vb=)|nu=)"></span></dd></dl></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>备注</h2><div id="IDBCSection"><p>
+            This structure is immutable and provides various operations for rectangle manipulation.
+            该结构是不可变的，并提供各种矩形操作功能。
+            </p><p>
+            The coordinate system assumes Y increases downward and X increases rightward.
+            坐标系假定Y向下增加，X向右增加。
+            </p></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>构造函数</h2><div id="IDAEFASection"><table id="ConstructorList" class="table is-hoverable"><tr><td><a href="62622a47-17e0-cb1b-3a51-cc4801f7d22b.htm">RectF(PointF, SizeF)</a></td><td>
+            Initializes a new instance of the RectF structure from location and size
+            从位置和大小初始化RectF结构的新实例
+            </td></tr><tr><td><a href="0f288352-86fa-ea57-00c5-83084dfc936a.htm">RectF(Single, Single, Single, Single)</a></td><td>
+            Represents a rectangle structure with single-precision floating-point coordinates and dimensions
+            表示具有单精度浮点坐标和尺寸的矩形结构
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>属性</h2><div id="IDUFASection"><table id="PropertyList" class="table is-hoverable"><tr><td><a href="ee845bb8-548e-285a-a4ce-29167e27449a.htm">Bottom</a></td><td>
+            Gets the y-coordinate of the bottom edge (readonly)
+            获取底部边缘的y坐标（只读）
+            </td></tr><tr><td><a href="ad2dcd8b-91a7-2717-7882-ead903fd4949.htm">BottomRight</a></td><td>
+            Gets the coordinates of the bottom-right corner (readonly)
+            获取右下角的坐标（只读）
+            </td></tr><tr><td><a href="1ebe8c83-6fe8-0a0a-4796-6b9fa889e0b5.htm">Left</a></td><td>
+            Gets or sets the x-coordinate of the left edge
+            获取或设置左侧边缘的x坐标
+            </td></tr><tr><td><a href="bee0a127-4c40-0c46-d219-d023f24d9478.htm">Location</a></td><td>
+            Gets or sets the location (top-left corner) of the rectangle
+            获取或设置矩形的位置（左上角）
+            </td></tr><tr><td><a href="47f7c712-d19c-c005-04f4-2048b224e722.htm">Right</a></td><td>
+            Gets the x-coordinate of the right edge (readonly)
+            获取右侧边缘的x坐标（只读）
+            </td></tr><tr><td><a href="7f4eba14-74ba-32cb-9b9c-db259860dfca.htm">Size</a></td><td>
+            Gets or sets the size of the rectangle
+            获取或设置矩形的大小
+            </td></tr><tr><td><a href="e22b9a53-1b69-1d1d-e02d-8135a7a20327.htm">Top</a></td><td>
+            Gets or sets the y-coordinate of the top edge
+            获取或设置顶部边缘的y坐标
+            </td></tr><tr><td><a href="fd7c220a-eae2-3d4c-4f44-5b9aea66a7a3.htm">TopLeft</a></td><td>
+            Gets the coordinates of the top-left corner (readonly)
+            获取左上角的坐标（只读）
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>方法</h2><div id="IDHFASection"><table id="MethodList" class="table is-hoverable"><tr><td><a href="bee72324-a1b3-7b06-f2a1-d7188a5f825b.htm">Add(PointF)</a></td><td>
+            Translates this rectangle by the specified point
+            将此矩形平移指定点
+            </td></tr><tr><td><a href="e67441f1-c491-25b4-9ce9-d9bfcde1b431.htm">Add(SizeF)</a></td><td>
+            Adds the specified size to this rectangle
+            将指定大小添加到此矩形
+            </td></tr><tr><td><a href="dd97bc55-4a54-10b7-4d72-479d91b24051.htm">Contains(PointF)</a></td><td>
+            Determines if the specified point is contained within this rectangle
+            确定指定点是否包含在此矩形内
+            </td></tr><tr><td><a href="adaaec70-484f-4a11-c6f0-7eababd097aa.htm">Contains(RectF)</a></td><td>
+            Determines if the specified rectangle is entirely contained within this rectangle
+            确定指定矩形是否完全包含在此矩形内
+            </td></tr><tr><td><a href="4fe30f5f-0984-5677-b07c-396803615a26.htm">Contains(Single, Single)</a></td><td>
+            Determines if the specified point is contained within this rectangle
+            确定指定点是否包含在此矩形内
+            </td></tr><tr><td><a href="5d442ad2-bb55-1cd0-3f63-35f7f6b850e1.htm">Equals</a></td><td>
+            Determines if this rectangle equals another rectangle
+            确定此矩形是否等于另一个矩形
+            </td></tr><tr><td><a href="332544db-fd62-578e-3d95-c89228356a7a.htm">FromLTRB</a></td><td>
+            Creates a RectF from edge coordinates (left, top, right, bottom)
+            从边缘坐标（左、上、右、下）创建RectF
+            </td></tr><tr><td><a href="https://learn.microsoft.com/dotnet/api/system.object.gettype" target="_blank" rel="noopener noreferrer">GetType</a></td><td>Gets the <a href="https://learn.microsoft.com/dotnet/api/system.type" target="_blank" rel="noopener noreferrer">Type</a> of the current instance.<br />(继承自 <a href="https://learn.microsoft.com/dotnet/api/system.object" target="_blank" rel="noopener noreferrer">Object</a>。)</td></tr><tr><td><a href="649ea89f-33eb-0e66-3f21-187eaa8f0a58.htm">Inflate(SizeF)</a></td><td>
+            Expands or shrinks the rectangle by the specified size
+            按指定大小扩展或收缩矩形
+            </td></tr><tr><td><a href="171d7a43-359b-99a4-57db-639a9beff6be.htm">Inflate(Single, Single)</a></td><td>
+            Expands or shrinks the rectangle by the specified amount
+            按指定量扩展或收缩矩形
+            </td></tr><tr><td><a href="7fe5206f-3e2d-1317-e1cd-a344c2e51d9d.htm">Inflate(Rect, Int32, Int32)</a></td><td>
+            Creates a rectangle that results from expanding the specified rectangle
+            创建通过扩展指定矩形而产生的新矩形
+            </td></tr><tr><td><a href="098a4ff3-60ae-6273-0253-1bf8964e0735.htm">Intersect(RectF)</a></td><td>
+            Computes the intersection between this rectangle and another
+            计算此矩形与另一个矩形的交集
+            </td></tr><tr><td><a href="399a0306-8e6a-7bf2-59f4-e779d5c495f4.htm">Intersect(RectF, RectF)</a></td><td>
+            Computes the intersection of two rectangles
+            计算两个矩形的交集
+            </td></tr><tr><td><a href="48cf90c2-5d50-9e11-1f16-8328f3df2b86.htm">IntersectsWith</a></td><td>
+            Determines if this rectangle intersects with another rectangle
+            确定此矩形是否与另一个矩形相交
+            </td></tr><tr><td><a href="442c9998-e07c-86b4-509d-84a995b6ff29.htm">Subtract(PointF)</a></td><td>
+            Translates this rectangle inversely by the specified point
+            将此矩形反向平移指定点
+            </td></tr><tr><td><a href="5bcaa246-e531-cab3-b6f1-6f21db079f4d.htm">Subtract(SizeF)</a></td><td>
+            Subtracts the specified size from this rectangle
+            从此矩形中减去指定大小
+            </td></tr><tr><td><a href="70929f79-7599-465f-4dfe-d3f5920b3a25.htm">ToString</a></td><td>
+            Returns a string representation of the rectangle
+            返回矩形的字符串表示形式
+            <br />(重写 <a href="https://learn.microsoft.com/dotnet/api/system.valuetype.tostring" target="_blank" rel="noopener noreferrer">ValueType<span id="LST5DD524E_2" data-languageSpecificText="cs=.|vb=.|cpp=::|nu=.|fs=."></span>ToString<span id="LST5DD524E_3" data-languageSpecificText="cs=()|vb=|cpp=()|nu=()|fs=()"></span></a>)</td></tr><tr><td><a href="4a228f77-edf2-5fc1-3b88-2c4fc4b42c46.htm">Union(RectF)</a></td><td>
+            Computes the smallest rectangle that contains both this rectangle and another
+            计算包含此矩形和另一个矩形的最小矩形
+            </td></tr><tr><td><a href="f356ee7d-b7d5-2460-c4a1-39040ccd40fb.htm">Union(RectF, RectF)</a></td><td>
+            Computes the smallest rectangle that contains both rectangles
+            计算包含两个矩形的最小矩形
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>运算符</h2><div id="IDNFASection"><table id="OperatorList" class="table is-hoverable"><tr><td><a href="275c1e5d-6850-6921-4e2e-937caa640509.htm">Addition(RectF, PointF)</a></td><td>
+            Translates a rectangle by the specified point
+            通过指定点平移矩形
+            </td></tr><tr><td><a href="66113a76-04f2-ed52-055c-d6bba433713b.htm">Addition(RectF, SizeF)</a></td><td>
+            Adds the specified size to the rectangle
+            将指定大小添加到矩形
+            </td></tr><tr><td><a href="3bb51b87-24e6-2898-4f4f-c21752ab4016.htm">BitwiseAnd(RectF, RectF)</a></td><td> </td></tr><tr><td><a href="26c41680-9f9d-3ad4-c2d6-3e1a124cf672.htm">BitwiseOr(RectF, RectF)</a></td><td>
+            Computes the union of two rectangles using bitwise OR operator (|)
+            使用按位OR运算符(|)计算两个矩形的并集
+            </td></tr><tr><td><a href="33ddd2c5-f304-eaff-864e-d6f91e7e0bf6.htm">Subtraction(RectF, PointF)</a></td><td>
+            Translates a rectangle inversely by the specified point
+            通过指定点反向平移矩形
+            </td></tr><tr><td><a href="fa41abd4-f362-6646-e7c0-fc01af5e1e6f.htm">Subtraction(RectF, SizeF)</a></td><td>
+            Subtracts the specified size from the rectangle
+            从矩形中减去指定大小
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>字段</h2><div id="IDAFASection"><table id="FieldList" class="table is-hoverable"><tr><td><a href="5c34e8b5-c352-66b0-2e3a-f7eb813a9440.htm">Height</a></td><td>
+            The height of the rectangle
+            矩形的高度
+            </td></tr><tr><td><a href="a06c3ede-b581-5923-8b3b-89dbdcc1cc07.htm">Width</a></td><td>
+            The width of the rectangle
+            矩形的宽度
+            </td></tr><tr><td><a href="0abe4ba2-b98f-abfc-8cdd-48a469dead05.htm">X</a></td><td>
+            The x-coordinate of the rectangle's origin (left edge)
+            矩形原点的x坐标（左边缘）
+            </td></tr><tr><td><a href="faabab5c-2c90-8240-1163-5aac95f741fa.htm">Y</a></td><td>
+            The y-coordinate of the rectangle's origin (top edge)
+            矩形原点的y坐标（上边缘）
+            </td></tr></table></div><h2 class="quickLinkHeader"><span class="icon toggleSection" tabindex="0"><i class="fa fa-angle-down"></i></span>参见</h2><div id="seeAlsoSection"><h4>引用</h4><div><a href="c40a0869-d9aa-5bd8-4ede-a30d53f156be.htm">DeploySharp.Data 命名空间</a></div></div></div><div id="InThisArticleColumn" class="column is-hidden-mobile"><nav class="menu sticky is-hidden"><p class="menu-label"><strong>In This Article</strong></p><ul id="InThisArticleMenu" class="menu-list"><li><a class="quickLink">Definition</a></li><li><a class="quickLink">备注</a></li><li><a class="quickLink">构造函数</a></li><li><a class="quickLink">属性</a></li><li><a class="quickLink">方法</a></li><li><a class="quickLink">运算符</a></li><li><a class="quickLink">字段</a></li><li><a class="quickLink">参见</a></li></ul></nav></div></div></div><footer id="PageFooter" class="footer border-top py-3 fixedFooter"><div class="columns"><div id="FooterContent" class="column"><p><a href="https://github.com/guojin-yan/DeploySharp.git" target="_blank" rel="noopener noreferrer">Copyright © 2025 Yan Guojin. All Rights Reserved.</a></p> 
+				</div></div></footer></div><script>$(function(){
+SetDefaultLanguage("cs");
+LoadTocFile(null, null);
+InitializeQuickLinks();
+
+$(".toggleSection" ).click(function () {
+    SectionExpandCollapse(this);
+});
+
+$(".toggleSection").keypress(function () {
+    SectionExpandCollapseCheckKey(this, event)
+});
+hljs.highlightAll();
+});</script></body></html>
